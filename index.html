@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanidhya Bajaj Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+/* Layout: a quiet reading desk; a slim contact header, then the portfolio pages stacked like sheets on a drafting table */
+:root{
+  --bg:#e9ecef; --sheet-shadow:rgba(30,40,55,.18); --fg:#1d2430; --muted:#5a6575; --rule:#cfd5dc; --accent:#2f5d8a;
+  --display:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#161b22;--sheet-shadow:rgba(0,0,0,.55);--fg:#e3e8ee;--muted:#9aa5b3;--rule:#2c3440;--accent:#8db6e0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161b22;--sheet-shadow:rgba(0,0,0,.55);--fg:#e3e8ee;--muted:#9aa5b3;--rule:#2c3440;--accent:#8db6e0;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 48px}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+header{display:flex;flex-direction:column;gap:6px;border-bottom:1px solid var(--rule);padding-bottom:20px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(26px,5vw,36px);line-height:1.15;margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:0}
+.contact{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:4px}
+.contact span{user-select:all}
+.contact a{color:var(--accent);text-decoration:none}
+.contact a:hover,.contact a:focus-visible{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sheets{display:flex;flex-direction:column;gap:24px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 1px 2px var(--sheet-shadow),0 8px 24px var(--sheet-shadow)}
+figcaption{font-size:12px;color:var(--muted);margin-top:8px;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Mechanical Engineering Portfolio</div>
+    <h1>Sanidhya (Sunny) Bajaj</h1>
+    <p class="sub">B.S. Mechanical Engineering, Business Minor, University of Illinois Urbana Champaign</p>
+    <div class="contact">
+      <span>sanidhya1186@gmail.com</span>
+      <span>(917) 416-2271</span>
+      <a href="https://linkedin.com/in/sanidhya11" target="_blank" rel="noopener">linkedin.com/in/sanidhya11</a>
+      <a href="SanidhyaBajaj_Portfolio.pdf" download>Download PDF</a>
+    </div>
+  </header>
+  <section class="sheets">
+    <figure><img src="pages/p-1.jpg" alt="Overview, At a Glance table, and core skills" width="1275" height="1650"><figcaption>Page 1 of 8 · Overview</figcaption></figure>
+    <figure><img src="pages/p-2.jpg" alt="Stargazer 2.0 avionics hardware bay" width="1275" height="1650" loading="lazy"><figcaption>Page 2 of 8 · Stargazer 2.0 Avionics Bay</figcaption></figure>
+    <figure><img src="pages/p-3.jpg" alt="FSAE main hoop and stair climbing robot leg" width="1275" height="1650" loading="lazy"><figcaption>Page 3 of 8 · FSAE Main Hoop, Stair Climbing Robot</figcaption></figure>
+    <figure><img src="pages/p-4.jpg" alt="UAV payload mounting brackets" width="1275" height="1650" loading="lazy"><figcaption>Page 4 of 8 · UAV Payload Brackets</figcaption></figure>
+    <figure><img src="pages/p-5.jpg" alt="Cascade heat exchanger" width="1275" height="1650" loading="lazy"><figcaption>Page 5 of 8 · Cascade Heat Exchanger</figcaption></figure>
+    <figure><img src="pages/p-6.jpg" alt="Wind turbine blade optimization" width="1275" height="1650" loading="lazy"><figcaption>Page 6 of 8 · Wind Turbine Blade Optimization</figcaption></figure>
+    <figure><img src="pages/p-7.jpg" alt="Gearbox driven assembly" width="1275" height="1650" loading="lazy"><figcaption>Page 7 of 8 · DFM Gearbox Assembly</figcaption></figure>
+    <figure><img src="pages/p-8.jpg" alt="FTC robot chassis and cube mechanism" width="1275" height="1650" loading="lazy"><figcaption>Page 8 of 8 · FTC Robot Chassis and Cube Mechanism</figcaption></figure>
+  </section>
+</div>
+</body>
+</html>
